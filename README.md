@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://bugrasurucu.github.io">
-    <img src="https://bugrasurucu.github.io/logo.svg" width="120" height="120" alt="Buğrahan Sürücü as a toy figure in a suit">
+  <a href="https://bugrasurucu.is-a.dev">
+    <img src="https://bugrasurucu.is-a.dev/logo.svg" width="120" height="120" alt="Buğrahan Sürücü as a toy figure in a suit">
   </a>
 </p>
 
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://bugrasurucu.github.io"><b>Website</b></a> &nbsp;&nbsp;
+  <a href="https://bugrasurucu.is-a.dev"><b>Website</b></a> &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/bugrahansurucu"><b>LinkedIn</b></a> &nbsp;&nbsp;
   <a href="https://medium.com/@bugrasurucu"><b>Medium</b></a> &nbsp;&nbsp;
   <a href="mailto:bugrasurucu.dev@gmail.com"><b>Email</b></a>
@@ -32,5 +32,6 @@
 
 ### Projects
 
-- **[Orbitron](https://github.com/bugrasurucu/autonomous-devops-platform)**: infrastructure agents that show their work. Reads a repository, writes Dockerfile, OpenTofu and a GitHub Actions workflow, scans and prices them with real tools, waits for approval, then builds and runs the app. [Architecture and details](https://bugrasurucu.github.io/projects/orbitron/)
-- **[This website](https://github.com/bugrasurucu/bugrasurucu.github.io)**: plain HTML and CSS, checked and deployed by GitHub Actions. [How it's published](https://bugrasurucu.github.io/blog/bu-site-nasil-yayinlaniyor/)
+- **[Orbitron](https://github.com/bugrasurucu/autonomous-devops-platform)**: infrastructure agents that show their work. Reads a repository, writes Dockerfile, OpenTofu and a GitHub Actions workflow, scans and prices them with real tools, waits for approval, then builds and runs the app. [Architecture and details](https://bugrasurucu.is-a.dev/projects/orbitron/)
+- **[Homelab](https://github.com/bugrasurucu/homelab)**: a GitOps Kubernetes lab. k3d locally and k3s on Oracle Cloud Always Free, Argo CD app of apps, kube-prometheus-stack. In progress.
+- **[This website](https://github.com/bugrasurucu/bugrasurucu.github.io)**: plain HTML and CSS, checked and deployed by GitHub Actions. [How it's published](https://bugrasurucu.is-a.dev/blog/bu-site-nasil-yayinlaniyor/)
